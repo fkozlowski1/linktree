@@ -1,0 +1,74 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: sans-serif;
+    background: linear-gradient(to bottom right, #f1f1f1, #b0b0b0); 
+    color: #000;
+}
+
+#karta {
+    width: 100%;
+    max-width: 400px;
+    background-color: #fff;
+    box-shadow: 12px 12px 24px rgba(0, 0, 0, 0.2);
+    border-radius: 20px;
+    padding: 20px;
+    text-align: center;
+}
+
+#naglowek img {
+    width: 100px;
+    height: 100px;
+    border-radius: 100%;
+    border: 5px solid #cd5c5c;
+    margin-bottom: 15px;
+    box-shadow: 12px 12px 24px rgba(0, 0, 0, 0.2);
+}
+
+#naglowek h1 {
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+#naglowek p {
+    font-size: 15px;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+#kontener {
+    width: 100%;
+}
+
+.link {
+    text-decoration: none;
+    display: block;
+    margin-bottom: 15px;
+}
+
+.kafelek {
+    width: 100%;
+    padding: 15px;
+    background-color: #cd5c5c;
+    color: #fff;
+    border-radius: 20px;
+    font-weight: 700;
+    text-align: center;
+    transition: all 0.2s ease-in-out;
+    box-shadow: 12px 12px 24px rgba(0, 0, 0, 0.2);
+}
+
+.kafelek:hover {
+    background-color: #d06c6c;
+    cursor: pointer;
+    transform: scale(1.1);
+}
